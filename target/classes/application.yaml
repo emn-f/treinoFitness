@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: treinos
+  datasource:
+    url: jdbc:h2:mem:treinos
+  jpa:
+    hibernate:
+      ddl-auto: update
